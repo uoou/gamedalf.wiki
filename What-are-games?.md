@@ -23,6 +23,10 @@ Less obviously, and more interestingly, a game of, say, [Counter Strike](https:/
 
 Even in a [completely linear narrative game](http://store.steampowered.com/app/203810/) (these games were jokingly referred to as '[walking simulators]()' and the name stuck) where your only decsion is where to look and when to interact, the agency is still profound and explicit. You are still *in* the game. It is the difference between seeing and doing. Looking through a window and being outside.
 
+>this is barely a game give me my money back you degenerate hipsters
+
+>A Steam [user Review of Dear Esther](http://steamcommunity.com/id/SOLDIER1ST/recommended/203810/)
+
 ##Emergence
 
 Which really just means complex results resulting from interactions between simple rules. It also implies creating a ruleset such that events are likely to occur that you could/would not have predicted.
