@@ -2,9 +2,9 @@
 
 >[Wikipedia](https://en.wikipedia.org/wiki/Philosophical_Investigations)
 
-"(Computer) Games" is a very broad category of things. How is an interactive text-based fiction really different from a choose your own adventure book? How is a computerised version of a boardgame distinct from the board game version? The term is, I think, *so* broad that little can be said that applies to *all* games.
+How is an interactive text-based fiction really different from a choose your own adventure book? How is a computerised version of a boardgame distinct from the board game version? 
 
-Let's just say a computer game is a game played on a computer and look at what's unique/special to games and what they do particularly well.
+"(Computer) Games" is a very broad category of things. The term is, I think, *so* broad that little can be said that applies to *all* games. Let's just say a computer game is a game played on a computer and look at what's unique/special to games and what they do particularly well.
 
 ##Agency
 
