@@ -1,4 +1,6 @@
-An obvious, if still interesting path in this investigation is to compare and contrast the universes created within computer games with older universes created by art, such as Dziga Vertov's ideal Russian city or Tolkien's Middle-earth. But this is *not* the only relevant role of such artists as Vertov and Tolkien; for it might be the case that their musings about their own created worlds illuminate, albeit indirectly, computer games (of which they could hardly have conceived). What follows *may be* a case in point. uoou has written:
+An obvious, if still interesting path in this investigation is to compare and contrast the universes created within computer games with older universes created by art, such as Dziga Vertov's ideal Russian city or Tolkien's Middle-earth. But this is *not* the only relevant role of such artists as Vertov and Tolkien; for it might be the case that their musings about their own created worlds illuminate, albeit indirectly, computer games (of which they could hardly have conceived). What follows *may* be a case in point. 
+
+uoou has written:
 
 > If the world of Middle Earth were made real and one could enter it and be an active, conscious participant, you, obviously, would be unlike other inhabitants because you'd be aware that you'd entered this 'other' world. Even if you were mundane and mortal, that would make you different and, I think, separate (aloof?). To *truly* be part of it you'd have to lose that external knowledge but then you'd be unaware of it (obviously) and then become a fictional character...?
 
