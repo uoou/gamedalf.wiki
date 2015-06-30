@@ -14,7 +14,7 @@ Agency is inextricably linked to interactivity. In most games you can *do* thing
 
 ###Making decisions
 
-One of the most profound things you can *do* in a game is make decisions. A game can usefully be thought of as a branching tree of decisions.
+One of the most profound things you can *do* in a game is make decisions. A (particular play-through of a) game can usefully be thought of as a branching tree of decisions.
 
 Some games present decisions as key narrative events; the player is explicitly presented with *A Decision* and be asked to (effectively) choose from a finite list of discreete and mututally exclusive options, which will likely have narrative rammifications at any point after the decision is made.  
 
