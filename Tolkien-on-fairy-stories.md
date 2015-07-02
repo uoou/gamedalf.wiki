@@ -1,4 +1,4 @@
-An obvious path is to compare _the universes_ created within computer games with older universes created by art, such as Dziga Vertov's ideal Russian city or Tolkien's Middle-earth. But it is also possible that the musings of these now dead artists *on their own art* have indirect relevance for computer games (of which they could hardly have conceived). What follows *may* be a case in point. 
+An obvious path is to compare _the universes_ created within computer games with older universes created by visual or narrative art, such as Dziga Vertov's ideal Russian city or Tolkien's Middle-earth. But it is also possible that the musings of these now dead artists *on their own art* have indirect relevance for computer games (of which they could hardly have conceived). What follows *may* be a case in point. 
 
 uoou has written:
 
