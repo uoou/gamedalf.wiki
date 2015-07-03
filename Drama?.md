@@ -10,7 +10,7 @@ Drama, beginning with ancient Greek tragedy, is also about choice; but choice of
 
 But if such choices have become cliches repeated ad nauseam, they still remain the stuff of drama - the fundamental matter that we watch as we gaze through the window: not the mundane *decisions* but the key life *choices* of others. It is this subject-matter that defines a performance as a drama or literature, or so many have assumed. And from this perspective the computer game is found wanting: for the doing rests upon purely instrumental decisions, not those irreconcilable existential struggles which reveal our deepest humanity.
 
-Oddly (or appropriately) enough, the gamer may here find a defender in J.R.R. Tolkien, or may at least borrow a line of defense from Tolkien's meditations upon fantasy...
+Oddly (or appropriately) enough, the gamer may here find a defender in J.R.R. Tolkien, or may at least borrow a line of defense from Tolkien's meditations upon fantasy... [I'll get to this soon(ish). I have to go back to the Tolkien text before I write it...]
 
 
 
